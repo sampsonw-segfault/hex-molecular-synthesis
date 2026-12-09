@@ -1,0 +1,10 @@
+[
+  { "symbol": "H", "name": "Hydrogen", "colorHex": "#38BDF8" },
+  { "symbol": "O", "name": "Oxygen", "colorHex": "#34D399" },
+  { "symbol": "C", "name": "Carbon", "colorHex": "#64748B" },
+  { "symbol": "Si", "name": "Silicon", "colorHex": "#8BA4C4" },
+  { "symbol": "N", "name": "Nitrogen", "colorHex": "#60A5FA" },
+  { "symbol": "He", "name": "Helium", "colorHex": "#C084FC" },
+  { "symbol": "Ar", "name": "Argon", "colorHex": "#A5B4FC" },
+  { "symbol": "Ne", "name": "Neon", "colorHex": "#FB7185" }
+]

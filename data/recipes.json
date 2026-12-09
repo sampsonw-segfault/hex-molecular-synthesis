@@ -1,0 +1,99 @@
+[
+  {
+    "id": "H2O",
+    "name": "Water",
+    "formula": "H2O",
+    "difficulty": 1,
+    "starterRows": 3,
+    "inertBlockCount": 5,
+    "movingObstacleCount": 0,
+    "pattern": [
+      { "q": 0, "r": 0, "element": "O" },
+      { "q": 1, "r": 0, "element": "H" },
+      { "q": -1, "r": 1, "element": "H" }
+    ],
+    "bonds": [[0, 1], [0, 2]]
+  },
+  {
+    "id": "CO2",
+    "name": "Carbon Dioxide",
+    "formula": "CO2",
+    "difficulty": 1,
+    "starterRows": 3,
+    "inertBlockCount": 5,
+    "movingObstacleCount": 0,
+    "pattern": [
+      { "q": 0, "r": 0, "element": "C" },
+      { "q": -1, "r": 0, "element": "O" },
+      { "q": 1, "r": 0, "element": "O" }
+    ],
+    "bonds": [[0, 1], [0, 2]]
+  },
+  {
+    "id": "SiO2",
+    "name": "Silica",
+    "formula": "SiO2",
+    "difficulty": 2,
+    "starterRows": 3,
+    "inertBlockCount": 5,
+    "movingObstacleCount": 0,
+    "pattern": [
+      { "q": 0, "r": 0, "element": "Si" },
+      { "q": -1, "r": 0, "element": "O" },
+      { "q": 1, "r": 0, "element": "O" }
+    ],
+    "bonds": [[0, 1], [0, 2]]
+  },
+  {
+    "id": "NH3",
+    "name": "Ammonia",
+    "formula": "NH3",
+    "difficulty": 2,
+    "starterRows": 3,
+    "inertBlockCount": 5,
+    "movingObstacleCount": 0,
+    "pattern": [
+      { "q": 0, "r": 0, "element": "N" },
+      { "q": 1, "r": 0, "element": "H" },
+      { "q": -1, "r": 1, "element": "H" },
+      { "q": 0, "r": -1, "element": "H" }
+    ],
+    "bonds": [[0, 1], [0, 2], [0, 3]]
+  },
+  {
+    "id": "CH4",
+    "name": "Methane",
+    "formula": "CH4",
+    "difficulty": 3,
+    "starterRows": 3,
+    "inertBlockCount": 5,
+    "movingObstacleCount": 0,
+    "pattern": [
+      { "q": 0, "r": 0, "element": "C" },
+      { "q": 1, "r": 0, "element": "H" },
+      { "q": 0, "r": 1, "element": "H" },
+      { "q": -1, "r": 0, "element": "H" },
+      { "q": 0, "r": -1, "element": "H" }
+    ],
+    "bonds": [[0, 1], [0, 2], [0, 3], [0, 4]]
+  },
+  {
+    "id": "noble_catalyst",
+    "name": "Noble Catalyst",
+    "formula": "HeArNe-CHNO",
+    "difficulty": 5,
+    "starterRows": 3,
+    "inertBlockCount": 7,
+    "movingObstacleCount": 2,
+    "pattern": [
+      { "q": 0, "r": 0, "element": "He" },
+      { "q": 1, "r": 0, "element": "Ar" },
+      { "q": 1, "r": -1, "element": "Ne" },
+      { "q": 0, "r": -1, "element": "O" },
+      { "q": -1, "r": 0, "element": "N" },
+      { "q": -1, "r": 1, "element": "C" },
+      { "q": 0, "r": 1, "element": "H" }
+    ],
+    "bonds": [[0, 1], [0, 2], [0, 3], [0, 4], [0, 5], [0, 6]]
+  }
+]
